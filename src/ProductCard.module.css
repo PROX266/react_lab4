@@ -1,0 +1,55 @@
+.Card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: "Manrope", sans-serif;
+}
+
+.Img {
+    display: flex;
+    align-items: center;
+    width: 20%;
+}
+
+.Title {
+    font-family: "Manrope", sans-serif;
+    font-size: 30px;
+}
+
+.Price {
+    margin-top: 10px;
+    font-family: "Manrope", sans-serif;
+    font-size: 30px;
+}
+
+.BtnGroup {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    font-family: "Manrope", sans-serif;
+}
+.CartBtn {
+    width: fit-content;
+    padding: 10px 16px;
+    background-color: #363240;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-family: "Manrope", sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.CartBtn:hover {
+    background-color: #4b4559;
+    box-shadow: 0 4px 12px rgba(34, 30, 44, 0.25);
+    transform: translateY(-1px);
+}
+
+
+.Counter {
+    margin-top: 1px;
+}

@@ -1,0 +1,4 @@
+body {
+    background-size: cover;
+    background: rgba(174, 170, 184, 1) url("assets/background images.svg") no-repeat fixed center;
+}
